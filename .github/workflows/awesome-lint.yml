@@ -1,0 +1,48 @@
+name: Awesome Lint
+
+on:
+  push:
+    branches:
+      - main
+  pull_request:
+    branches:
+      - main
+
+jobs:
+  markdown:
+    name: Markdown checks
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Markdown lint
+        uses: DavidAnson/markdownlint-cli2-action@v19
+        with:
+          globs: |
+            README.md
+            CONTRIBUTING.md
+
+      - name: Local link and asset checks
+        shell: bash
+        run: |
+          test -f README.md
+          test -f CONTRIBUTING.md
+          test -f LICENSE
+          test -f assets/banner.png
+          grep -q "Learning to predict, reason, and plan in latent space." README.md
+          grep -q "Latent meme corner" README.md
+          grep -q "CC0 1.0 Universal" LICENSE
+
+          python3 - <<'PY'
+          import pathlib
+          import re
+          import sys
+
+          readme = pathlib.Path("README.md").read_text(encoding="utf-8")
+          local_paths = re.findall(r'\[[^\]]+\]\((?!https?://|mailto:|#)([^)]+)\)', readme)
+          missing = [path for path in local_paths if not pathlib.Path(path).exists()]
+          if missing:
+              print("Missing local links/assets:", missing)
+              sys.exit(1)
+          PY

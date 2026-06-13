@@ -1,0 +1,83 @@
+name: Paper suggestion
+description: Suggest a paper, benchmark, codebase, or project for the list.
+title: "[Paper] "
+labels:
+  - paper-suggestion
+body:
+  - type: input
+    id: paper-title
+    attributes:
+      label: Paper title
+      placeholder: "V-JEPA 2: Self-Supervised Video Models Enable Understanding, Prediction and Planning"
+    validations:
+      required: true
+  - type: input
+    id: authors
+    attributes:
+      label: Authors
+      placeholder: "Author One, Author Two, ..."
+    validations:
+      required: true
+  - type: input
+    id: year-venue
+    attributes:
+      label: Year / venue
+      placeholder: "2026, arXiv / NeurIPS / ICLR / ..."
+    validations:
+      required: true
+  - type: input
+    id: paper-link
+    attributes:
+      label: Paper link
+      placeholder: "https://arxiv.org/abs/..."
+    validations:
+      required: true
+  - type: input
+    id: code-link
+    attributes:
+      label: Code link
+      placeholder: "https://github.com/..."
+  - type: input
+    id: project-page
+    attributes:
+      label: Project page
+      placeholder: "https://example.github.io/project/"
+  - type: dropdown
+    id: section
+    attributes:
+      label: Section
+      options:
+        - Surveys and Position Papers
+        - Yann LeCun / JEPA Series
+        - Classical Latent World Models
+        - Latent Planning and Control
+        - Latent Reasoning in Language Models
+        - Latent Action Models
+        - Video World Models
+        - Embodied AI and Robotics
+        - Evaluation, Interpretability, and Benchmarks
+        - Open-Source Codebases
+        - Related Awesome Lists
+    validations:
+      required: true
+  - type: textarea
+    id: relevance
+    attributes:
+      label: Why it is relevant
+      description: "Explain what the latent state does: prediction, dynamics, reasoning, planning, control, or action modeling."
+      placeholder: "This belongs because..."
+    validations:
+      required: true
+  - type: checkboxes
+    id: checklist
+    attributes:
+      label: Checklist
+      options:
+        - label: The paper is not just a generic embedding or representation-learning paper.
+          required: true
+        - label: The latent representation is central to prediction, reasoning, dynamics, planning, control, or action modeling.
+          required: true
+        - label: The paper link is a primary source such as arXiv, OpenReview, an official conference page, or an official project page.
+          required: true
+        - label: I included code/project links only if they are real official links.
+          required: true
