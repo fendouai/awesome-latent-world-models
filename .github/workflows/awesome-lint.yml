@@ -30,8 +30,9 @@ jobs:
           test -f CONTRIBUTING.md
           test -f LICENSE
           test -f assets/banner.png
+          test -f assets/latent-meme.png
           grep -q "Learning to predict, reason, and plan in latent space." README.md
-          grep -q "Latent meme corner" README.md
+          grep -q "Latent Meme Corner" README.md
           grep -q "CC0 1.0 Universal" LICENSE
 
           python3 - <<'PY'
