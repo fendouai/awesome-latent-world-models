@@ -11,6 +11,7 @@ Good candidates use latent representations for at least one of:
 - planning, control, model-predictive control, or tree search over hidden states
 - JEPA-style predictive representation learning
 - latent reasoning, hidden-state deliberation, or concept-space language modeling
+- latent visual reasoning in VLMs or MLLMs
 - latent action modeling or action-conditioned prediction
 - embodied or robotics models where the latent state supports prediction or action
 

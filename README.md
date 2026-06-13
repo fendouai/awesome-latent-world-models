@@ -22,6 +22,7 @@ Last curated: 2026-06-13.
 - [Classical Latent World Models](#classical-latent-world-models)
 - [Latent Planning and Control](#latent-planning-and-control)
 - [Latent Reasoning in Language Models](#latent-reasoning-in-language-models)
+- [Latent Reasoning in VLMs](#latent-reasoning-in-vlms)
 - [Latent Action Models](#latent-action-models)
 - [Video World Models](#video-world-models)
 - [Embodied AI and Robotics](#embodied-ai-and-robotics)
@@ -36,7 +37,7 @@ Last curated: 2026-06-13.
 1. **Why latent world models?** Read LeCun's position paper, Ha and Schmidhuber's *World Models*, and PlaNet.
 2. **How do agents plan in latent space?** Follow Dreamer, TD-MPC, TD-MPC2, MuZero, and EfficientZero.
 3. **Why JEPA?** Read I-JEPA, V-JEPA, V-JEPA 2, V-JEPA 2.1, and LeWorldModel.
-4. **What is new in language reasoning?** Compare COCONUT, recurrent-depth latent reasoning, and concept-space models.
+4. **What is new in latent reasoning?** Compare COCONUT, recurrent-depth latent reasoning, concept-space models, and visual latent reasoning in VLMs.
 5. **Where does embodied control enter?** Study latent action policies, LAPA/LAWM, V-JEPA 2-AC, WAMs, and robotics world models.
 
 ## Latent Meme Corner
@@ -89,6 +90,14 @@ Last curated: 2026-06-13.
 - **Large Concept Models: Language Modeling in a Sentence Representation Space** — Models sequences at a higher-level concept embedding scale instead of only next-token space. [![arXiv](https://img.shields.io/badge/arXiv-2412.08821-b31b1b.svg)](https://arxiv.org/abs/2412.08821)
 - **Dynamic Large Concept Models: Latent Reasoning in an Adaptive Semantic Space** — Allocates computation between tokens and compressed concept latents through learned semantic boundaries. [![arXiv](https://img.shields.io/badge/arXiv-2512.24617-b31b1b.svg)](https://arxiv.org/abs/2512.24617)
 - **Spatiotemporal Hidden-State Dynamics as a Signature of Internal Reasoning in Large Language Models** — Proposes hidden-state transition statistics for probing when reasoning-like computation is happening internally. [![arXiv](https://img.shields.io/badge/arXiv-2605.01853-b31b1b.svg)](https://arxiv.org/abs/2605.01853)
+
+## Latent Reasoning in VLMs
+
+- **Latent Chain-of-Thought for Visual Reasoning** — Treats LVLM reasoning as posterior inference and learns latent visual CoT with amortized variational inference rather than only supervised textual rationales. [![arXiv](https://img.shields.io/badge/arXiv-2510.23925-b31b1b.svg)](https://arxiv.org/abs/2510.23925)
+- **Multimodal Latent Reasoning via Hierarchical Visual Cues Injection** — HIVE injects global-to-regional visual cues into recurrent latent reasoning loops for grounded slow thinking in MLLMs. [![arXiv](https://img.shields.io/badge/arXiv-2602.05359-b31b1b.svg)](https://arxiv.org/abs/2602.05359)
+- **Multimodal Latent Reasoning via Predictive Embeddings** — Pearl uses JEPA-inspired predictive embedding alignment to internalize multimodal tool-use trajectories in latent space. [![arXiv](https://img.shields.io/badge/arXiv-2604.08065-b31b1b.svg)](https://arxiv.org/abs/2604.08065)
+- **Self-Consistent Latent Reasoning: Long Latent Sequence Reasoning for Vision-Language Model** — SCOLAR addresses information-gain collapse in long visual latent CoT by anchoring auxiliary visual tokens to the original visual space. [![arXiv](https://img.shields.io/badge/arXiv-2605.12163-b31b1b.svg)](https://arxiv.org/abs/2605.12163)
+- **ReGuLaR: Relation-Grounded Latent Reasoning for Large Vision-Language Models** — Grounds latent reasoning states in question-relevant objects and relations so LVLMs can reason beyond unstructured continuous traces. [![arXiv](https://img.shields.io/badge/arXiv-2605.30587-b31b1b.svg)](https://arxiv.org/abs/2605.30587)
 
 ## Latent Action Models
 
